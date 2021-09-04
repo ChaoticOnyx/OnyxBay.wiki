@@ -1,10 +1,10 @@
-**Readme**
+**Разработка**
 
 [Home](https://github.com/ChaoticOnyx/OnyxBay/wiki)
 
 [Guide to Development](https://github.com/ChaoticOnyx/OnyxBay/wiki/Guide-to-Development)
 
-**Readme**
+**Дизайн документы**
 
 [Cortical Borer](https://github.com/ChaoticOnyx/OnyxBay/wiki/Cortical-borer)
 
