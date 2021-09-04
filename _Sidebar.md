@@ -1,16 +1,19 @@
-**Разработка**
-
+**Welcome**
 * [Home](https://github.com/ChaoticOnyx/OnyxBay/wiki)
+
+* [Readme](https://github.com/ChaoticOnyx/OnyxBay/wiki/Readme)
+
+**Development**
 
 * [Contributing](https://github.com/ChaoticOnyx/OnyxBay/wiki/Contributing)
 
 * [Issue Processing](https://github.com/ChaoticOnyx/OnyxBay/wiki/Issue-Processing)
 
-* [Readme](https://github.com/ChaoticOnyx/OnyxBay/wiki/Readme)
+
 
 * [Guide to Development](https://github.com/ChaoticOnyx/OnyxBay/wiki/Guide-to-Development)
 
-**Дизайн документы**
+**Design documentation**
 
 * [Cortical Borer](https://github.com/ChaoticOnyx/OnyxBay/wiki/Cortical-borer)
 
