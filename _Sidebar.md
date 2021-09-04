@@ -2,6 +2,8 @@
 
 * [Home](https://github.com/ChaoticOnyx/OnyxBay/wiki)
 
+* [Readme](https://github.com/ChaoticOnyx/OnyxBay/wiki/Readme)
+
 * [Guide to Development](https://github.com/ChaoticOnyx/OnyxBay/wiki/Guide-to-Development)
 
 **Дизайн документы**
