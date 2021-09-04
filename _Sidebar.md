@@ -4,6 +4,8 @@
 
 * [Contributing](https://github.com/ChaoticOnyx/OnyxBay/wiki/Contributing)
 
+* [Issue Processing](https://github.com/ChaoticOnyx/OnyxBay/wiki/Issue-Processing)
+
 * [Readme](https://github.com/ChaoticOnyx/OnyxBay/wiki/Readme)
 
 * [Guide to Development](https://github.com/ChaoticOnyx/OnyxBay/wiki/Guide-to-Development)
