@@ -1,17 +1,17 @@
 **Разработка**
 
-[Home](https://github.com/ChaoticOnyx/OnyxBay/wiki)
+* [Home](https://github.com/ChaoticOnyx/OnyxBay/wiki)
 
-[Guide to Development](https://github.com/ChaoticOnyx/OnyxBay/wiki/Guide-to-Development)
+* [Guide to Development](https://github.com/ChaoticOnyx/OnyxBay/wiki/Guide-to-Development)
 
 **Дизайн документы**
 
-[Cortical Borer](https://github.com/ChaoticOnyx/OnyxBay/wiki/Cortical-borer)
+* [Cortical Borer](https://github.com/ChaoticOnyx/OnyxBay/wiki/Cortical-borer)
 
-[Nuclear Emergency](https://github.com/ChaoticOnyx/OnyxBay/wiki/Nuclear-emergency)
+* [Nuclear Emergency](https://github.com/ChaoticOnyx/OnyxBay/wiki/Nuclear-emergency)
 
-[Vox Raiders](https://github.com/ChaoticOnyx/OnyxBay/wiki/Vox-raiders)
+* [Vox Raiders](https://github.com/ChaoticOnyx/OnyxBay/wiki/Vox-raiders)
 
-[Vampire](https://github.com/ChaoticOnyx/OnyxBay/wiki/Vampire)
+* [Vampire](https://github.com/ChaoticOnyx/OnyxBay/wiki/Vampire)
 
-[Space Wizard](https://github.com/ChaoticOnyx/OnyxBay/wiki/Space-Wizard)
+* [Space Wizard](https://github.com/ChaoticOnyx/OnyxBay/wiki/Space-Wizard)
