@@ -24,3 +24,5 @@
 * [Vampire](https://github.com/ChaoticOnyx/OnyxBay/wiki/Vampire)
 
 * [Space Wizard](https://github.com/ChaoticOnyx/OnyxBay/wiki/Space-Wizard)
+
+* [Character skills](https://github.com/ChaoticOnyx/OnyxBay/wiki/Character-skills)
