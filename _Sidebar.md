@@ -9,7 +9,7 @@
 
 * [Issue Processing](https://github.com/ChaoticOnyx/OnyxBay/wiki/Issue-Processing)
 
-
+* [Guide to Development (new)](https://github.com/ChaoticOnyx/OnyxBay/wiki/Guide-to-Development-(new))
 
 * [Guide to Development](https://github.com/ChaoticOnyx/OnyxBay/wiki/Guide-to-Development)
 
