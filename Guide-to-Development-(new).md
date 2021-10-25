@@ -115,3 +115,82 @@ P.S. Автор гайда рекомендует использовать [Stro
 Поэтому в движок были добавлены переменные step_x и step_y, позволяющие движение по пикселам. Они присутствуют у каждого атома. Принцип их работы в том, что когда Вы ставите новый объект на карте, чтобы использовать эти самые переменные, игра думает, что Вы избавились от всех стандартных настроек движения и написали свои собственные, хоть Вы ничего и не писали.
 
 Чтобы избавиться от этой проблемы, нужно сохранить карту, закрыть Dream Maker и открыть файл карты (с расширением .dmm) в текстовом редакторе, например, в блокноте. Найдите в файле строки с step_x и step_y, а затем уберите все их упоминания. Когда их в коде карты не останется, сохраните файл, снова откройте её в Dream Maker и перекомпилируйте код. 
+
+
+### Список возможных доступов
+Ебись с этим, Артемоним :smirk_cat: 
+**Станция***
+access_security = 1 - Охранный доступ.
+access_brig = 2 - Бриг.
+access_armory = 3 - Оружейная.
+access_forensics_lockers = 4 - Кабинет Детектива.
+access_medical = 5 - Медицинский доступ.
+access_morgue = 6 - Морг.
+access_tox = 7 - Исследование Токсинов.
+access_tox_storage = 8 - Склад Токсинов.
+access_genetics = 9 - Отдел Генетики.
+access_engine = 10 - Инженерный отсек.
+access_engine_equip = 11 - Инженерный склад.
+access_maint_tunnels = 12 - Техтоннели.
+access_external_airlocks = 13 - Шлюзы в космос.
+access_emergency_storage = 14 - Аварийный склад.
+access_change_ids = 15 - Доступ на изменение ИД-карт.
+access_ai_upload = 16 - Загрузка ИИ.
+access_teleporter = 17 - Телепорт.
+access_eva = 18 - EVA.
+access_heads = 19 - Доступ глав.
+access_captain = 20 - Кабинет Капитана.
+access_all_personal_lockers = 21 - Личный шкафчик.
+access_chapel_office = 22 - Церковь.
+access_tech_storage = 23 - Техсклад.
+access_atmospherics = 24 - Атмосферный отсек.
+access_bar = 25 - Бар.
+access_janitor = 26 - Коморка уборщика.
+access_crematorium = 27 - Крематорий.
+access_kitchen = 28 - Кухня.
+access_robotics = 29 - Робототехника.
+access_rd = 30 - Кабинет РД.
+access_cargo = 31 - Карго.
+access_construction = 32 - Незаконченный отсек.
+access_chemistry = 33 - Химия.
+access_cargo_bot = 34 - Каргоботы, MULE.
+access_hydroponics = 35 - Гидропоника.
+access_manufacturing = 36 - Производство дронов.
+access_library = 37 - Библиотека.
+access_lawyer = 38 - Кабинет адвоката.
+access_virology = 39 - Вирусология.
+access_cmo = 40 - Кабинет СМО.
+access_qm = 41 - Кабинет КМа.
+access_court = 42 - Зал суда.
+access_clown = 43 - Клоун.
+access_mime = 44 - Мим.
+access_surgery = 45 - Операционная.
+access_theatre = 46 - Театр.
+access_research = 47 - Исследовательский отдел.
+access_mining = 48 - Шахта.
+access_mining_office = 49 - не используется.
+access_mailsorting = 50 - Почтовая сортировка.
+access_mint = 51 - Плавильня.
+access_mint_vault = 52 - Склад плавильни.
+access_heads_vault = 53 - Склад глав.
+access_mining_station = 54 - Шахтёрская станция.
+access_xenobiology = 55 - Ксенобиология.
+access_ce = 56 - Кабинет СЕ.
+access_hop = 57 - Кабинет ХоПа.
+access_hos = 58 - Кабинет ХоСа.
+access_RC_announce = 59 - Сообщения с консолей запросов.
+access_keycard_auth = 60 - Используется для событий, требующих подтверждение двумя картами.
+access_tcomsat = 61 - Доступ ко всему оборудованию на телекоме.
+***Доступ на ЦентКомм***
+В основном для использования администраторами.
+access_cent_general = 101 - Общий доступ.
+access_cent_thunder = 102 - Thunderdome.
+access_cent_specops = 103 - Отряд спецопераций.
+access_cent_medical = 104 - Медицинский/Научный доступ
+access_cent_living = 105 - Жилые помещения.
+access_cent_storage = 106 - Склад.
+access_cent_teleporter = 107 - Телепорт.
+access_cent_creed = 108 - Кабинет Главы Спецопераций.
+access_cent_captain = 109 - Капитанский доступ/Консоль доступа/ИИ.
+***Прочий доступ***
+access_syndicate = 150 - Доступ на Базе Синдиката. 
