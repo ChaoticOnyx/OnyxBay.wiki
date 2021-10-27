@@ -34,12 +34,11 @@
 2. [GitHub Desktop](https://desktop.github.com/)
 3. [Visual Studio Code](https://code.visualstudio.com/)
     1. [BYOND](https://marketplace.visualstudio.com/items?itemName=ss13.byond): Помогает VS Code понимать BYOND-код, а VSC в свою очередь поможет его писать.
-    2. [Bracket Pair Colorizer 2](https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer-2): Раскрашивает парные скобки в цвета в соответствии с их вложенностью. Помогает ориентироваться в коде.
-    3. [indent-rainbow](https://marketplace.visualstudio.com/items?itemName=oderwat.indent-rainbow): Раскрашивает табуляцию разных уровней в разные цвета. Помогает ориентироваться в коде.
-    4. [GitLens — Git supercharged](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
+    2. [indent-rainbow](https://marketplace.visualstudio.com/items?itemName=oderwat.indent-rainbow): Раскрашивает табуляцию разных уровней в разные цвета. Помогает ориентироваться в коде.
+    3. [GitLens — Git supercharged](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
         1. Позволяет увидеть, когда и кто изменял код в последний раз и во все предыдущие коммиты
         2. Позволяет сравнить текущий код с актуальной и предыдущими версиями
-    5. [Yet another Discord Presence](https://marketplace.visualstudio.com/items?itemName=satoqz.yet-another-discord-presence): Теперь в Discord-профиле видно, какой вы крутой кодер 😎
+    4. [Yet another Discord Presence](https://marketplace.visualstudio.com/items?itemName=satoqz.yet-another-discord-presence): Теперь в Discord-профиле видно, какой вы крутой кодер 😎
 4. [DeskPins](https://efotinis.neocities.org/deskpins/): Позволяет закрепить любое окно поверх всех окон. Можно закрепить маленькое окно клиента игры и удобно дебажить в развёрнутом на фоне VSCode.
 
 Ознакомьтесь с нашим общим [Гайдом по Разработке](https://github.com/ChaoticOnyx/OnyxBay/blob/dev/docs/contributing.md#основное). Сейчас многое вам может быть не ясно, так что в ближайшие недели вы откроете его ещё не один раз, однако, прочитать его сейчас необходимо.
