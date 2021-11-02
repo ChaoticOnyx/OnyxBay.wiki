@@ -9,11 +9,11 @@
 
 * [Issue Processing](https://github.com/ChaoticOnyx/OnyxBay/wiki/Issue-Processing)
 
-* [Guide to Development (WIP)](https://github.com/ChaoticOnyx/OnyxBay/wiki/Guide-to-Development-(new))
-
 * [Guide to Development](https://github.com/ChaoticOnyx/OnyxBay/wiki/Guide-to-Development)
 
-**Design documentation**
+* [Guide to Development (WIP)](https://github.com/ChaoticOnyx/OnyxBay/wiki/Guide-to-Development-(new))
+
+**[Design documentation](https://github.com/ChaoticOnyx/OnyxBay/wiki/Дизайн-документы)**
 
 * [Cortical Borer](https://github.com/ChaoticOnyx/OnyxBay/wiki/Cortical-borer)
 
