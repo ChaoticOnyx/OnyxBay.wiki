@@ -26,3 +26,5 @@
 * [Space Wizard](https://github.com/ChaoticOnyx/OnyxBay/wiki/Space-Wizard)
 
 * [Character skills](https://github.com/ChaoticOnyx/OnyxBay/wiki/Character-skills)
+
+* [Zombie (WIP)](https://github.com/ChaoticOnyx/OnyxBay/wiki/Зомби-(WIP))
