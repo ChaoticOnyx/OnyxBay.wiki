@@ -13,6 +13,8 @@
 
 * [Guide to Development (WIP)](https://github.com/ChaoticOnyx/OnyxBay/wiki/Guide-to-Development-(new))
 
+* [Guide to mapping (Заплатки эдишен)](https://github.com/ChaoticOnyx/OnyxBay/wiki/Guide-to-mapping-(%D0%97%D0%B0%D0%BF%D0%BB%D0%B0%D1%82%D0%BA%D0%B8-%D1%8D%D0%B4%D0%B8%D1%88%D0%B5%D0%BD))
+
 **[Design documentation](https://github.com/ChaoticOnyx/OnyxBay/wiki/Дизайн-документы)**
 
 * [Cortical Borer](https://github.com/ChaoticOnyx/OnyxBay/wiki/Cortical-borer)
