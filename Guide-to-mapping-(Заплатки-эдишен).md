@@ -32,22 +32,24 @@
 
 Шаг один с половиной:
 
-Открой `icons/misc/map_ent.dmi` и добавь иконку своей заплатке, не забудь ее назвать *your-name*
+Открой `icons/misc/map_ent.dmi` и добавь иконку своей заплатке, не забудь ее назвать *your-name*.
 
 Шаг второй:
 
-Надеюсь, ты уже все замаппил, иначе нахуй ты вообще это читаешь? Закинь все свои заплатки в карты по пути `mapname/your-name/`, чтобы было что-то вроде
+Надеюсь, что ты уже всё замаппил. Закинь все свои заплатки в карты по пути `mapname/your-name/`, чтобы было что-то вроде
 
 `exodus/adminstash/bdsm-stash.dmm`
 
 `exodus/adminstash/uwu-dungeon.dmm`
 
-Так вот, открываешь `code/__defines/mapping.dm` и добавляешь свои дефайны заплаток сразу после последнего `#define MAP_`
+Так вот, открываешь `code/__defines/mapping.dm` и добавляешь свои дефайны заплаток сразу после последнего `#define MAP_`.
+
 В формате:
 ```
 #define MAP_YOURNAME_VARIATION-NAME 	"variation-name"
 ```
 Где *variation-name* это название твоей заплаточной карты без разрешения файла (т.е. не "*furry-stash.dmm*", а просто "*furry-stash*")
+
 Например:
 ```
 #define MAP_ADMINSTASH_BDSMSTASH 	"bdsm-stash"
@@ -63,7 +65,7 @@
 
 Шаг три:
 
-Все самое сложное позади, осталось лишь эту всю хуйню подключить.
+Все самое сложное позади, осталось лишь всё это подключить.
 
 Идешь в `code/datums/configuration/mapping_section.dm`
 И в `/datum/configuration_section/mapping` прописываешь свою заплатку по умолчанию сразу после последнего `var/preferable_какое-то_название`
